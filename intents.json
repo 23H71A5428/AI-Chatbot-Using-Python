@@ -1,0 +1,116 @@
+
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "How are you"
+      ],
+      "responses": [
+        "Hello! Welcome to our chatbot.",
+        "Hi there! How can I help you?",
+        "Hey! Nice to meet you."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "Talk to you later",
+        "See you soon"
+      ],
+      "responses": [
+        "Goodbye! Have a nice day.",
+        "See you soon!",
+        "Take care!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "Thanks a lot",
+        "I appreciate your help"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help you!",
+        "My pleasure!"
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "What is your name",
+        "Who are you",
+        "Tell me your name",
+        "What should I call you"
+      ],
+      "responses": [
+        "I am an AI chatbot.",
+        "You can call me SmartBot!",
+        "I am your virtual assistant."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "Can you help me",
+        "I need help",
+        "Help me please",
+        "What can you do"
+      ],
+      "responses": [
+        "Sure! I am here to help you.",
+        "I can answer your questions.",
+        "Ask me anything!"
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "How is the weather",
+        "Is it raining",
+        "Tell me about the weather",
+        "Is it sunny today"
+      ],
+      "responses": [
+        "I cannot check live weather yet, but I can help with general questions.",
+        "Live weather information is not available in my current version."
+      ]
+    },
+    {
+      "tag": "hours",
+      "patterns": [
+        "What are your working hours",
+        "When are you available",
+        "Are you available now",
+        "What time do you work"
+      ],
+      "responses": [
+        "I am available anytime!",
+        "You can chat with me 24/7."
+      ]
+    },
+    {
+      "tag": "age",
+      "patterns": [
+        "How old are you",
+        "When were you created",
+        "What is your age"
+      ],
+      "responses": [
+        "I am an AI chatbot, so I do not have a human age.",
+        "I am always learning!"
+      ]
+    }
+  ]
+}
